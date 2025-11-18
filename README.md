@@ -1,7 +1,5 @@
 # Passo a passo: criar repositório Git, commit, push, clone e configurar credenciais (via terminal)
 
-> Este guia está em ordem cronológica e mostra **todos os comandos via terminal**, com explicações e exemplos.
-
 ---
 
 ## Pré-requisitos
